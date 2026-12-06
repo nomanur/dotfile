@@ -103,9 +103,10 @@
   "dock": {
     "pinned": [
       "com.thisisgm.flea",
-      "chromium",
       "omacalc",
       "omawrite",
+      "google-chrome",
+      "chromium",
       "X",
       "YouTube"
     ],
